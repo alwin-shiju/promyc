@@ -1,0 +1,79 @@
+* {
+  padding: 0%;
+  margin: 0%;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  background-color: hsla(0, 0%, 54%, 0.5);
+}
+
+.bg-image {
+  background-image: url('../img/gray-sofa-brown-living-room-with-copy-space\ \(1\).jpg');
+  height: 690px;
+  background-position: center;
+  background-size: cover;
+}
+
+.textone {
+  text-align: center;
+  font-size: 25px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: aliceblue;
+  padding-top: 100px;
+
+}
+
+
+.nav ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin-top: 20px;
+  padding: 20px;
+  padding-right: 80px;
+  color: aliceblue;
+}
+
+.logo {
+  padding-left: 50px;
+}
+
+.c-textone {
+  color: rgb(63, 71, 66);
+}
+
+.logo-name {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 12px;
+}
+
+.logo-name .color-wood {
+  color: rgb(107, 31, 31);
+  padding-right: 850px;
+  padding-top: 25px;
+}
+
+.about-us {
+  display: inline-block;
+  padding: 8px 15px;
+  background-color: hsla(0, 0%, 54%, 0.5);
+  color: rgb(255, 255, 255);
+  font-family: sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 12px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.about-us:hover {
+  background: #c8a680;
+  transform:translateY(-3px);
+}
+.box {
+  padding-top: 30px;
+  padding-right: 40px;
+}
